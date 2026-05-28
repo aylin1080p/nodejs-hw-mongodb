@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Aylin Gunes",
+    "phoneNumber": "+90-555-010-1001",
+    "email": "aylin@example.com",
+    "isFavourite": true,
+    "contactType": "personal"
+  },
+  {
+    "name": "Mert Yilmaz",
+    "phoneNumber": "+90-555-010-1002",
+    "email": "mert@example.com",
+    "isFavourite": false,
+    "contactType": "work"
+  },
+  {
+    "name": "Elif Kaya",
+    "phoneNumber": "+90-555-010-1003",
+    "email": "elif@example.com",
+    "isFavourite": true,
+    "contactType": "home"
+  },
+  {
+    "name": "Can Demir",
+    "phoneNumber": "+90-555-010-1004",
+    "email": "can@example.com",
+    "isFavourite": false,
+    "contactType": "personal"
+  },
+  {
+    "name": "Selin Arslan",
+    "phoneNumber": "+90-555-010-1005",
+    "email": "selin@example.com",
+    "isFavourite": false,
+    "contactType": "work"
+  },
+  {
+    "name": "Burak Aydin",
+    "phoneNumber": "+90-555-010-1006",
+    "email": "burak@example.com",
+    "isFavourite": true,
+    "contactType": "home"
+  },
+  {
+    "name": "Derya Ozkan",
+    "phoneNumber": "+90-555-010-1007",
+    "email": "derya@example.com",
+    "isFavourite": false,
+    "contactType": "personal"
+  },
+  {
+    "name": "Ece Sahin",
+    "phoneNumber": "+90-555-010-1008",
+    "email": "ece@example.com",
+    "isFavourite": true,
+    "contactType": "work"
+  },
+  {
+    "name": "Kaan Yildiz",
+    "phoneNumber": "+90-555-010-1009",
+    "email": "kaan@example.com",
+    "isFavourite": false,
+    "contactType": "home"
+  },
+  {
+    "name": "Zeynep Ozturk",
+    "phoneNumber": "+90-555-010-1010",
+    "email": "zeynep@example.com",
+    "isFavourite": false,
+    "contactType": "personal"
+  }
+]
