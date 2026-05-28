@@ -13,6 +13,12 @@ export const setupServer = () => {
   app.use(cors());
   app.use(pino());
 
+  app.get('/', (req, res) => {
+    res.status(200).json({
+      message: 'Contacts API is running',
+    });
+  });
+
   app.get('/contacts', getContactsController);
   app.get('/contacts/:contactId', getContactByIdController);
 
