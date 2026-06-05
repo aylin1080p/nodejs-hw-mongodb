@@ -6,6 +6,7 @@ export const getAllContacts = async ({
   sortBy = 'name',
   sortOrder = 'asc',
   filter = {},
+  userId,
 } = {}) => {
   const limit = perPage;
   const skip = (page - 1) * perPage;
@@ -16,6 +17,9 @@ export const getAllContacts = async ({
   }
   if (filter.isFavourite !== undefined) {
     findQuery.isFavourite = filter.isFavourite;
+  }
+  if (userId) {
+    findQuery.userId = userId;
   }
 
   const query = Contact.find(findQuery);
@@ -42,20 +46,23 @@ export const getAllContacts = async ({
   };
 };
 
-export const getContactById = async (contactId) => {
-  return await Contact.findById(contactId);
+export const getContactById = async (contactId, userId) => {
+  return await Contact.findOne({ _id: contactId, userId });
 };
 
-export const createContact = async (payload) => {
-  return await Contact.create(payload);
+export const createContact = async (payload, userId) => {
+  return await Contact.create({
+    ...payload,
+    userId,
+  });
 };
 
-export const updateContact = async (contactId, payload) => {
-  return await Contact.findByIdAndUpdate(contactId, payload, {
+export const updateContact = async (contactId, payload, userId) => {
+  return await Contact.findOneAndUpdate({ _id: contactId, userId }, payload, {
     new: true,
   });
 };
 
-export const deleteContact = async (contactId) => {
-  return await Contact.findByIdAndDelete(contactId);
+export const deleteContact = async (contactId, userId) => {
+  return await Contact.findOneAndDelete({ _id: contactId, userId });
 };

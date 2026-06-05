@@ -13,6 +13,11 @@ const contactSchema = new mongoose.Schema(
     email: {
       type: String,
     },
+    userId: {
+      type: String,
+      required: true,
+      index: true,
+    },
     isFavourite: {
       type: Boolean,
       default: false,

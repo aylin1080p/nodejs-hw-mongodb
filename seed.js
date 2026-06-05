@@ -26,6 +26,7 @@ const normalizeContact = (contact) => ({
   name: contact.name,
   phoneNumber: contact.phoneNumber ?? contact.phone ?? contact.number,
   email: contact.email,
+  userId: contact.userId ?? process.env.SEED_USER_ID ?? 'seed-user',
   isFavourite: contact.isFavourite ?? contact.isFavorite ?? contact.favorite ?? false,
   contactType: contact.contactType ?? contact.type ?? 'personal',
 });
