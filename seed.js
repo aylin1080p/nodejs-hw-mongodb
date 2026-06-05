@@ -14,6 +14,10 @@ const contactsFilePath = process.argv[2]
   : path.join(__dirname, 'contacts.json');
 
 const buildConnectionString = () => {
+  if (process.env.MONGODB_URI) {
+    return process.env.MONGODB_URI;
+  }
+
   const user = process.env.MONGODB_USER;
   const password = process.env.MONGODB_PASSWORD;
   const url = process.env.MONGODB_URL;
